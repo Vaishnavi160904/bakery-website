@@ -285,10 +285,11 @@ input, select, textarea { font-family: inherit; }
   text-align: center;
 }
 .hero-image img {
-  max-height: 380px;
-  margin: 0 auto;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow);
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
 }
 .hero-dots {
   display: flex;

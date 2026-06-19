@@ -4,7 +4,7 @@ const PRODUCTS = {
   'chocolate-truffle': {
     id: 'chocolate-truffle',
     name: 'Chocolate Truffle Cake',
-    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=300&fit=crop',
     price: 1199,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -13,19 +13,19 @@ const PRODUCTS = {
     badge: 'Bestseller'
   },
   'red-velvet': {
-    id: 'red-velvet',
-    name: 'Red Velvet Cake',
-    image: 'https://images.unsplash.com/photo-1586788680434-30d324b2d5ea?w=400&h=400&fit=crop',
-    price: 1099,
-    weight: '1 kg',
-    serves: 'Serves 8-10',
-    rating: 4.7,
-    reviews: 980
-  },
+  id: 'red-velvet',
+  name: 'Red Velvet Cake',
+  image: 'https://assets.giftalove.com/resources/common/giftimages/largeimage/tempting-red-velvet-cake.jpg',
+  price: 1099,
+  weight: '1 kg',
+  serves: 'Serves 8-10',
+  rating: 4.7,
+  reviews: 980
+},
   'chocolate-pastry': {
     id: 'chocolate-pastry',
     name: 'Chocolate Pastry',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1605807646983-377bc5a76493?w=1000&auto=format&fit=crop&q=60',
     price: 299,
     weight: '1 Piece',
     serves: 'Serves 1',
@@ -35,7 +35,7 @@ const PRODUCTS = {
   'black-forest': {
     id: 'black-forest',
     name: 'Black Forest Cake',
-    image: 'https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400&h=400&fit=crop',
+    image: 'https://media.istockphoto.com/id/1278918978/photo/choco-chips-cake.jpg?s=612x612&w=0&k=20&c=nVcDeeEt6wbpJy5Lv8rsLj4wLk31DNRxAqVWfP5Zmpk=',
     price: 899,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -46,7 +46,7 @@ const PRODUCTS = {
   'butterscotch': {
     id: 'butterscotch',
     name: 'Butterscotch Cake',
-    image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=400&fit=crop',
+    image: 'https://floriwish.in/wp-content/uploads/2025/07/9e3f2df4-7f3f-4b05-8d04-6119af21986c.webp',
     price: 799,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -56,7 +56,7 @@ const PRODUCTS = {
   'pineapple': {
     id: 'pineapple',
     name: 'Pineapple Cake',
-    image: 'https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&h=400&fit=crop',
+    image: 'https://www.allrecipes.com/thmb/hrz4e9LmqHuRt5ueYKoklbUwQU4=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/ALR-232612-pineapple-upside-down-cake-from-dole-VAT-4x3-83ff0ba9baf84d4892b566f9c0c2683c.jpg',
     price: 699,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -67,7 +67,7 @@ const PRODUCTS = {
   'kitkat': {
     id: 'kitkat',
     name: 'KitKat Chocolate Cake',
-    image: 'https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=400&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=300&h=300&fit=crop',
     price: 1299,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -78,8 +78,7 @@ const PRODUCTS = {
   'blueberry': {
     id: 'blueberry',
     name: 'Blueberry Cake',
-    image: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5ba?w=400&h=400&fit=crop',
-    price: 999,
+    image: 'https://cdn-efokf.nitrocdn.com/ZQRozOsOErnVmjhbXawnlhMkSGhlXiWW/assets/images/optimized/rev-a89d3ed/www.doorstepcake.com/wp-content/uploads/2022/03/yummy-blueberry-cake.jpg',
     weight: '1 kg',
     serves: 'Serves 8-10',
     rating: 4.6,
@@ -88,8 +87,7 @@ const PRODUCTS = {
   'ferrero': {
     id: 'ferrero',
     name: 'Ferrero Rocher Cake',
-    image: 'https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400&h=400&fit=crop',
-    price: 1499,
+    image: 'https://www.homecookingadventure.com/wp-content/uploads/2022/01/ferrero_rochercake_main.jpg',
     weight: '1 kg',
     serves: 'Serves 8-10',
     rating: 4.8,
@@ -99,7 +97,7 @@ const PRODUCTS = {
   'rainbow': {
     id: 'rainbow',
     name: 'Rainbow Cake',
-    image: 'https://images.unsplash.com/photo-1562448245-9dc49d82a172?w=400&h=400&fit=crop',
+    image: 'https://sweetlycakes.com/wp-content/uploads/2025/08/rainbowcake-20.jpg',
     price: 1199,
     weight: '1 kg',
     serves: 'Serves 8-10',
@@ -213,14 +211,37 @@ function showToast(message) {
 }
 
 function initDefaultCart() {
-  if (!localStorage.getItem(CART_KEY)) {
-    const defaultCart = [
-      { id: 'chocolate-truffle', name: 'Chocolate Truffle Cake', image: PRODUCTS['chocolate-truffle'].image, price: 1199, weight: '1 kg', serves: 'Serves 8-10', qty: 1 },
-      { id: 'red-velvet', name: 'Red Velvet Cake', image: PRODUCTS['red-velvet'].image, price: 1099, weight: '1 kg', serves: 'Serves 8-10', qty: 1 },
-      { id: 'chocolate-pastry', name: 'Chocolate Pastry', image: PRODUCTS['chocolate-pastry'].image, price: 299, weight: '1 Piece', serves: 'Serves 1', qty: 1 }
-    ];
-    localStorage.setItem(CART_KEY, JSON.stringify(defaultCart));
-  }
+  const defaultCart = [
+    {
+      id: 'chocolate-truffle',
+      name: 'Chocolate Truffle Cake',
+      image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=300&fit=crop',
+      price: 1199,
+      weight: '1 kg',
+      serves: 'Serves 8-10',
+      qty: 1
+    },
+    {
+      id: 'red-velvet',
+      name: 'Red Velvet Cake',
+      image: 'https://assets.giftalove.com/resources/common/giftimages/largeimage/tempting-red-velvet-cake.jpg',
+      price: 1099,
+      weight: '1 kg',
+      serves: 'Serves 8-10',
+      qty: 1
+    },
+    {
+      id: 'chocolate-pastry',
+      name: 'Chocolate Pastry',
+      image: 'https://images.unsplash.com/photo-1605807646983-377bc5a76493?w=300&h=300&fit=crop',
+      price: 299,
+      weight: '1 Piece',
+      serves: 'Serves 1',
+      qty: 1
+    }
+  ];
+
+  localStorage.setItem(CART_KEY, JSON.stringify(defaultCart));
 }
 
 function renderCartPage() {
@@ -494,10 +515,10 @@ function initCarousel() {
 
 function initHeroSlider() {
   const images = [
-    'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1562448245-9dc49d82a172?w=600&h=500&fit=crop',
-    'https://images.unsplash.com/photo-1586788680434-30d324b2d5ea?w=600&h=500&fit=crop'
-  ];
+  'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80', // Chocolate Cake
+  'https://media.istockphoto.com/id/506620395/photo/pakistani-mithai.webp?a=1&b=1&s=612x612&w=0&k=20&c=SRAZtazuy3UhsIo6AqNFE-POJcejwdbZg9EntcnFbeM=', // Strawberry Cake
+  'https://media.istockphoto.com/id/163064596/photo/gulab-jamun.webp?a=1&b=1&s=612x612&w=0&k=20&c=F_5_AgCdrsecO13W-wiuCZAwYZPBpN3UETTyYtQQlLM='  // Vanilla Cake
+];
   let current = 0;
   const heroImg = document.getElementById('hero-image');
   const dots = document.querySelectorAll('.hero-dot');
